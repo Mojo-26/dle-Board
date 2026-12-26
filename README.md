@@ -34,7 +34,7 @@ Download `index.html`, double-click it (or drag it into a browser window), and i
 
 ## How to add a game
 
-Suggest a game here
+Suggest a game here -> jdbarb2001@gmail.com or see GitHub discussions
 ---
 
 ## How favorites work
